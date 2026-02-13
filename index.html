@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hai Baby</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="glass-card">
+            <h1 class="title">Hai Baby.....</h1>
+
+            <div class="image-wrapper">
+                <img src="images/girl.png" alt="Cute Girl" id="main-image">
+                <div id="nose-trigger"></div>
+            </div>
+
+            <p class="instruction" id="instruction-text">Surprise chudalante Mukku Paina click cheyyi ✨</p>
+        </div>
+    </div>
+
+    <div id="heart-container"></div>
+
+    <script>
+        const mainImage = document.getElementById('main-image');
+
+        mainImage.addEventListener('click', () => {
+            window.location.href = 'start.html';
+        });
+    </script>
+</body>
+
+</html>
